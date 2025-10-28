@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aula de Matemáticas - I.E. Santander</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #dff6ff, #ffffff);
+      text-align: center;
+    }
+
+    header {
+      background-color: #1a73e8; /* Color principal distinto */
+      color: white;
+      padding: 30px 20px;
+      border-bottom: 6px solid #0a47a3;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    header h1 {
+      font-size: 42px;
+      margin: 0;
+      font-weight: 700;
+    }
+
+    header h2 {
+      font-size: 26px;
+      margin-top: 10px;
+      color: #bbdefb;
+    }
+
+    .contenedor {
+      margin-top: 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .imagen-aula {
+      width: 85%;
+      max-width: 750px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease, filter 0.3s ease;
+      filter: brightness(1.15) contrast(1.1);
+    }
+
+    .imagen-aula:hover {
+      transform: scale(1.05);
+      filter: brightness(1.25);
+    }
+
+    .descripcion {
+      background-color: rgba(255, 255, 255, 0.9);
+      max-width: 850px;
+      margin: 20px;
+      padding: 25px;
+      border-radius: 20px;
+      font-size: 18px;
+      line-height: 1.6;
+      color: #0d1b2a;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .descripcion h3 {
+      color: #1a73e8;
+      font-size: 24px;
+      margin-bottom: 15px;
+    }
+
+    .boton-volver {
+      display: inline-block;
+      margin: 20px 0;
+      background-color: #1a73e8;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    .boton-volver:hover {
+      background-color: #42a5f5;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Institución Educativa Santander</h1>
+    <h2>Aula de Matemáticas</h2>
+  </header>
+
+  <div class="contenedor">
+    <img class="imagen-aula" src="IMG/AULA DE CALCULO.jpg" alt="Aula de Matemáticas">
+
+    <div class="descripcion">
+      <h3>🧮 Bienvenido al Aula de Matemáticas</h3>
+      <p>Este es el espacio donde los números cobran vida. En el aula de Matemáticas exploramos el razonamiento lógico, la resolución de problemas y la creatividad a través de cálculos, fórmulas y desafíos que ponen a prueba la mente.</p>
+
+      <p>Aprender matemáticas aquí no es solo hacer cuentas; es comprender, analizar y aplicar los conocimientos para construir un pensamiento sólido. La meta es que cada estudiante vea las matemáticas como un lenguaje que explica el mundo.</p>
+
+      <p><em>“Las matemáticas son el arte de dar el mismo nombre a cosas diferentes.” — Henri Poincaré</em></p>
+    </div>
+
+    <a href="index.html" class="boton-volver">← Volver al menú principal</a>
+  </div>
+
+</body>
+</html>

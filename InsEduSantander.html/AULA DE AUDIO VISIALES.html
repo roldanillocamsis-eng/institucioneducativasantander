@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aula de Audiovisuales - I.E. Santander</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(circle at top left, #0a0a0a, #111, #1b0033);
+      text-align: center;
+      color: #e0e0e0;
+    }
+
+    header {
+      background: linear-gradient(90deg, #1b0033, #4b0082, #000000);
+      color: #e0e0e0;
+      padding: 35px 20px;
+      border-bottom: 5px solid #7b3fe4;
+      box-shadow: 0 0 25px rgba(123, 63, 228, 0.5);
+    }
+
+    header h1 {
+      font-size: 44px;
+      margin: 0;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    header h2 {
+      font-size: 26px;
+      margin-top: 10px;
+      color: #b084ff;
+      font-weight: 500;
+    }
+
+    .contenedor {
+      margin-top: 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .imagen-aula {
+      width: 85%;
+      max-width: 800px;
+      border-radius: 20px;
+      box-shadow: 0 0 30px rgba(123, 63, 228, 0.6);
+      transition: transform 0.4s ease, filter 0.4s ease;
+      filter: brightness(1.15) contrast(1.2) saturate(1.2);
+    }
+
+    .imagen-aula:hover {
+      transform: scale(1.05);
+      filter: brightness(1.3);
+      box-shadow: 0 0 50px rgba(123, 63, 228, 0.9);
+    }
+
+    .descripcion {
+      background-color: rgba(20, 20, 20, 0.9);
+      max-width: 850px;
+      margin: 20px;
+      padding: 30px;
+      border-radius: 20px;
+      font-size: 18px;
+      line-height: 1.7;
+      color: #d1c4ff;
+      box-shadow: 0 0 25px rgba(123, 63, 228, 0.3);
+    }
+
+    .descripcion h3 {
+      color: #b084ff;
+      font-size: 26px;
+      margin-bottom: 15px;
+    }
+
+    .boton-volver {
+      display: inline-block;
+      margin: 30px 0;
+      background: linear-gradient(90deg, #4b0082, #7b3fe4);
+      color: #fff;
+      padding: 12px 30px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .boton-volver:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 25px rgba(123, 63, 228, 0.6);
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 15px;
+      background-color: #0a0a0a;
+      color: #7b3fe4;
+      font-size: 14px;
+      box-shadow: 0 -5px 15px rgba(123, 63, 228, 0.2);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Institución Educativa Santander</h1>
+    <h2>Aula de Audiovisuales</h2>
+  </header>
+
+  <div class="contenedor">
+    <img class="imagen-aula" src="IMG/SAL DE AUDIO VISUALES.jpg" alt="Aula de Audiovisuales">
+
+    <div class="descripcion">
+      <h3>🎥 Bienvenido al Aula de Audiovisuales</h3>
+      <p>En este espacio la imaginación cobra vida a través de la imagen, el sonido y el movimiento. Aquí aprendemos a contar historias, a comunicar emociones y a transformar ideas en experiencias visuales.</p>
+
+      <p>Exploramos la fotografía, el cine, la edición y el poder del mensaje audiovisual. La creatividad, la tecnología y la comunicación se unen para construir contenido con impacto.</p>
+
+      <p><em>“El arte del cine consiste en hacer visible lo invisible.” — Jean-Luc Godard</em></p>
+    </div>
+
+    <a href="index.html" class="boton-volver">← Volver al menú principal</a>
+  </div>
+
+  <footer>
+    © 2025 Institución Educativa Santander — Aula de Audiovisuales
+  </footer>
+
+</body>
+</html>

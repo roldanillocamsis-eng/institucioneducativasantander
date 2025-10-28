@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aula de Música - I.E. Santander</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(circle at top left, #000000, #1a1a1a, #2b0040);
+      color: #f0f0f0;
+      text-align: center;
+    }
+
+    header {
+      background: linear-gradient(90deg, #2b0040, #000000, #8e44ad);
+      color: #f0f0f0;
+      padding: 35px 20px;
+      border-bottom: 5px solid #ffb100;
+      box-shadow: 0 0 25px rgba(255, 177, 0, 0.5);
+    }
+
+    header h1 {
+      font-size: 44px;
+      margin: 0;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    header h2 {
+      font-size: 26px;
+      margin-top: 10px;
+      color: #ffb100;
+      font-weight: 500;
+    }
+
+    .contenedor {
+      margin-top: 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .imagen-aula {
+      width: 85%;
+      max-width: 800px;
+      border-radius: 20px;
+      box-shadow: 0 0 35px rgba(255, 177, 0, 0.6);
+      transition: transform 0.4s ease, filter 0.4s ease;
+      filter: brightness(1.1) contrast(1.1) saturate(1.2);
+    }
+
+    .imagen-aula:hover {
+      transform: scale(1.05);
+      filter: brightness(1.25);
+      box-shadow: 0 0 50px rgba(255, 177, 0, 0.9);
+    }
+
+    .descripcion {
+      background-color: rgba(20, 20, 20, 0.9);
+      max-width: 850px;
+      margin: 20px;
+      padding: 30px;
+      border-radius: 20px;
+      font-size: 18px;
+      line-height: 1.7;
+      color: #ffdb70;
+      box-shadow: 0 0 25px rgba(255, 177, 0, 0.3);
+    }
+
+    .descripcion h3 {
+      color: #ffb100;
+      font-size: 26px;
+      margin-bottom: 15px;
+    }
+
+    .boton-volver {
+      display: inline-block;
+      margin: 30px 0;
+      background: linear-gradient(90deg, #ffb100, #ff8800);
+      color: #000;
+      padding: 12px 30px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .boton-volver:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 25px rgba(255, 177, 0, 0.6);
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 15px;
+      background-color: #000;
+      color: #ffb100;
+      font-size: 14px;
+      box-shadow: 0 -5px 15px rgba(255, 177, 0, 0.2);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Institución Educativa Santander</h1>
+    <h2>Aula de Música</h2>
+  </header>
+
+  <div class="contenedor">
+    <img class="imagen-aula" src="IMG/AULA DE MUSICA.jpg" alt="Aula de Música">
+
+    <div class="descripcion">
+      <h3>🎶 Bienvenido al Aula de Música</h3>
+      <p>En este espacio, cada nota tiene un propósito y cada sonido cuenta una historia. Aquí exploramos el ritmo, la melodía y la armonía como formas de expresión y comunicación.</p>
+
+      <p>Aprendemos a escuchar, a interpretar y a crear, entendiendo la música como un lenguaje universal capaz de conectar corazones y despertar emociones.</p>
+
+      <p><em>“Donde las palabras fallan, la música habla.” — Hans Christian Andersen</em></p>
+    </div>
+
+    <a href="index.html" class="boton-volver">← Volver al menú principal</a>
+  </div>
+
+  <footer>
+    © 2025 Institución Educativa Santander — Aula de Música
+  </footer>
+
+</body>
+</html>

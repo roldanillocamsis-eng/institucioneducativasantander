@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aula de Química - I.E. Santander</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #e8fff3, #ffffff);
+      text-align: center;
+    }
+
+    header {
+      background-color: #2e7d32; /* Verde químico */
+      color: white;
+      padding: 30px 20px;
+      border-bottom: 6px solid #1b5e20;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    header h1 {
+      font-size: 42px;
+      margin: 0;
+      font-weight: 700;
+    }
+
+    header h2 {
+      font-size: 26px;
+      margin-top: 10px;
+      color: #a5d6a7;
+    }
+
+    .contenedor {
+      margin-top: 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .imagen-aula {
+      width: 85%;
+      max-width: 750px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease, filter 0.3s ease;
+      filter: brightness(1.1) contrast(1.05) saturate(1.15);
+    }
+
+    .imagen-aula:hover {
+      transform: scale(1.05);
+      filter: brightness(1.25);
+    }
+
+    .descripcion {
+      background-color: rgba(255, 255, 255, 0.9);
+      max-width: 850px;
+      margin: 20px;
+      padding: 25px;
+      border-radius: 20px;
+      font-size: 18px;
+      line-height: 1.6;
+      color: #0d260d;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .descripcion h3 {
+      color: #2e7d32;
+      font-size: 24px;
+      margin-bottom: 15px;
+    }
+
+    .boton-volver {
+      display: inline-block;
+      margin: 20px 0;
+      background-color: #2e7d32;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    .boton-volver:hover {
+      background-color: #43a047;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Institución Educativa Santander</h1>
+    <h2>Aula de Química</h2>
+  </header>
+
+  <div class="contenedor">
+    <img class="imagen-aula" src="IMG/AULA DE QUIMICA.jpg" alt="Aula de Química">
+
+    <div class="descripcion">
+      <h3>🧪 Bienvenido al Aula de Química</h3>
+      <p>En este espacio exploramos los secretos de la materia, los elementos y las reacciones que dan vida al mundo que nos rodea. La Química es la ciencia de la transformación: convierte lo simple en extraordinario.</p>
+
+      <p>Aprendemos sobre átomos, moléculas y enlaces, realizando experimentos que despiertan la curiosidad y el pensamiento científico. Cada mezcla, cada cambio de color y cada reacción es una oportunidad para descubrir algo nuevo.</p>
+
+      <p><em>“Nada se pierde, todo se transforma.” — Antoine Lavoisier</em></p>
+    </div>
+
+    <a href="index.html" class="boton-volver">← Volver al menú principal</a>
+  </div>
+
+</body>
+</html>

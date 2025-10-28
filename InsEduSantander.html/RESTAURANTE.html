@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurante Escolar - I.E. Santander</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #fff5e1, #ffe5b4, #ffd166);
+      color: #333;
+      text-align: center;
+    }
+
+    header {
+      background: linear-gradient(90deg, #ff9f1c, #ffbf69, #ffb703);
+      color: white;
+      padding: 35px 20px;
+      border-bottom: 5px solid #fb8500;
+      box-shadow: 0 0 25px rgba(251, 133, 0, 0.4);
+    }
+
+    header h1 {
+      font-size: 44px;
+      margin: 0;
+      font-weight: 700;
+    }
+
+    header h2 {
+      font-size: 26px;
+      margin-top: 10px;
+      color: #fff7e6;
+      font-weight: 500;
+    }
+
+    .contenedor {
+      margin-top: 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .imagen-aula {
+      width: 85%;
+      max-width: 800px;
+      border-radius: 20px;
+      box-shadow: 0 0 35px rgba(251, 133, 0, 0.4);
+      transition: transform 0.4s ease, filter 0.4s ease;
+      filter: brightness(1.1) contrast(1.1) saturate(1.2);
+    }
+
+    .imagen-aula:hover {
+      transform: scale(1.05);
+      filter: brightness(1.25);
+      box-shadow: 0 0 55px rgba(251, 133, 0, 0.6);
+    }
+
+    .descripcion {
+      background-color: rgba(255, 255, 240, 0.9);
+      max-width: 850px;
+      margin: 20px;
+      padding: 35px;
+      border-radius: 20px;
+      font-size: 18px;
+      line-height: 1.8;
+      color: #444;
+      box-shadow: 0 0 30px rgba(251, 133, 0, 0.2);
+    }
+
+    .descripcion h3 {
+      color: #fb8500;
+      font-size: 26px;
+      margin-bottom: 15px;
+    }
+
+    .boton-volver {
+      display: inline-block;
+      margin: 30px 0;
+      background: linear-gradient(90deg, #fb8500, #ffb703);
+      color: #fff;
+      padding: 12px 30px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .boton-volver:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 25px rgba(251, 133, 0, 0.5);
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 15px;
+      background-color: #fb8500;
+      color: #fff7e6;
+      font-size: 14px;
+      box-shadow: 0 -5px 15px rgba(251, 133, 0, 0.2);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Institución Educativa Santander</h1>
+    <h2>Restaurante Escolar</h2>
+  </header>
+
+  <div class="contenedor">
+    <img class="imagen-aula" src="IMG/RESTAURANTE.jpg" alt="Restaurante escolar">
+
+    <div class="descripcion">
+      <h3>🍽 Bienvenido al Restaurante Escolar</h3>
+      <p>El restaurante es un espacio donde la comunidad educativa comparte más que alimentos: comparte momentos, risas y energía para seguir aprendiendo.</p>
+
+      <p>Aquí promovemos una alimentación saludable, el respeto por el entorno y la convivencia. Cada plato representa cuidado, compromiso y nutrición para el cuerpo y la mente.</p>
+
+      <p><em>“Comer bien es una forma de respeto hacia uno mismo.”</em></p>
+    </div>
+
+    <a href="index.html" class="boton-volver">← Volver al menú principal</a>
+  </div>
+
+  <footer>
+    © 2025 Institución Educativa Santander — Restaurante Escolar
+  </footer>
+
+</body>
+</html>

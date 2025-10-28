@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Papelería - I.E. Santander</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #f7e9d7, #ffd6a5, #fcbf49);
+      color: #333;
+      text-align: center;
+    }
+
+    header {
+      background: linear-gradient(90deg, #fcbf49, #ff9f1c, #f77f00);
+      color: white;
+      padding: 35px 20px;
+      border-bottom: 5px solid #ffbe0b;
+      box-shadow: 0 0 25px rgba(255, 190, 11, 0.5);
+    }
+
+    header h1 {
+      font-size: 44px;
+      margin: 0;
+      font-weight: 700;
+    }
+
+    header h2 {
+      font-size: 26px;
+      margin-top: 10px;
+      color: #fff7e6;
+      font-weight: 500;
+    }
+
+    .contenedor {
+      margin-top: 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .imagen-aula {
+      width: 85%;
+      max-width: 750px;
+      border-radius: 20px;
+      box-shadow: 0 0 35px rgba(255, 190, 11, 0.5);
+      transition: transform 0.4s ease, filter 0.4s ease;
+      filter: brightness(1.1) contrast(1.1);
+    }
+
+    .imagen-aula:hover {
+      transform: scale(1.05);
+      filter: brightness(1.25);
+      box-shadow: 0 0 50px rgba(255, 190, 11, 0.8);
+    }
+
+    .descripcion {
+      background-color: rgba(255, 250, 235, 0.9);
+      max-width: 850px;
+      margin: 20px;
+      padding: 30px;
+      border-radius: 20px;
+      font-size: 18px;
+      line-height: 1.7;
+      color: #444;
+      box-shadow: 0 0 25px rgba(255, 190, 11, 0.2);
+    }
+
+    .descripcion h3 {
+      color: #f77f00;
+      font-size: 26px;
+      margin-bottom: 15px;
+    }
+
+    .boton-volver {
+      display: inline-block;
+      margin: 30px 0;
+      background: linear-gradient(90deg, #ffbe0b, #faa307);
+      color: #fff;
+      padding: 12px 30px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .boton-volver:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 25px rgba(255, 190, 11, 0.6);
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 15px;
+      background-color: #f77f00;
+      color: #fff7e6;
+      font-size: 14px;
+      box-shadow: 0 -5px 15px rgba(255, 190, 11, 0.2);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Institución Educativa Santander</h1>
+    <h2>Área de Papelería</h2>
+  </header>
+
+  <div class="contenedor">
+    <img class="imagen-aula" src="IMG/PAPELERIA.jpg" alt="Papelería escolar">
+
+    <div class="descripcion">
+      <h3>🖋 Bienvenido al área de Papelería</h3>
+      <p>Este es el corazón logístico del colegio, donde se encuentran los materiales que impulsan el aprendizaje: cuadernos, lápices, colores, carpetas y todo lo necesario para construir conocimiento.</p>
+
+      <p>La papelería representa el orden, la creatividad y la dedicación. Aquí los estudiantes y docentes encuentran las herramientas para dar vida a sus ideas, proyectos y clases.</p>
+
+      <p><em>“El conocimiento comienza con una hoja en blanco y un lápiz dispuesto a crear.”</em></p>
+    </div>
+
+    <a href="index.html" class="boton-volver">← Volver al menú principal</a>
+  </div>
+
+  <footer>
+    © 2025 Institución Educativa Santander — Área de Papelería
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rectoría - I.E. Santander</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #f4f6fa, #ffffff);
+      text-align: center;
+    }
+
+    header {
+      background: linear-gradient(90deg, #0b2c59, #1e3d73);
+      color: #f8f8f8;
+      padding: 35px 20px;
+      border-bottom: 6px solid #d4af37; /* Dorado institucional */
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+    }
+
+    header h1 {
+      font-size: 44px;
+      margin: 0;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    header h2 {
+      font-size: 26px;
+      margin-top: 10px;
+      color: #d4af37;
+      font-weight: 500;
+    }
+
+    .contenedor {
+      margin-top: 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .imagen-aula {
+      width: 85%;
+      max-width: 780px;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease, filter 0.3s ease;
+      filter: brightness(1.08) contrast(1.1);
+    }
+
+    .imagen-aula:hover {
+      transform: scale(1.03);
+      filter: brightness(1.2);
+    }
+
+    .descripcion {
+      background-color: rgba(255, 255, 255, 0.96);
+      max-width: 850px;
+      margin: 20px;
+      padding: 30px;
+      border-radius: 20px;
+      font-size: 18px;
+      line-height: 1.7;
+      color: #0b2c59;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      text-align: justify;
+    }
+
+    .descripcion h3 {
+      color: #1e3d73;
+      font-size: 26px;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    .boton-volver {
+      display: inline-block;
+      margin: 30px 0;
+      background-color: #1e3d73;
+      color: #f8f8f8;
+      padding: 12px 30px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    .boton-volver:hover {
+      background-color: #2f539b;
+      transform: scale(1.05);
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 15px;
+      background-color: #0b2c59;
+      color: #d4af37;
+      font-size: 14px;
+      box-shadow: 0 -5px 10px rgba(0, 0, 0, 0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Institución Educativa Santander</h1>
+    <h2>Rectoría</h2>
+  </header>
+
+  <div class="contenedor">
+    <img class="imagen-aula" src="IMG/RECTORIA.jpg" alt="Oficina de Rectoría">
+
+    <div class="descripcion">
+      <h3>🏫 Espacio de Dirección y Liderazgo</h3>
+      <p>La Rectoría es el corazón administrativo y académico de nuestra institución. Desde aquí se lideran los procesos educativos, se gestionan los proyectos escolares y se promueve una convivencia basada en el respeto, la responsabilidad y la excelencia.</p>
+
+      <p>En este espacio se toman decisiones que inspiran, orientan y fortalecen la formación integral de cada estudiante, buscando siempre el bienestar de la comunidad educativa.</p>
+
+      <p><em>“Liderar es servir con visión, compromiso y ejemplo.”</em></p>
+    </div>
+
+    <a href="index.html" class="boton-volver">← Volver al menú principal</a>
+  </div>
+
+  <footer>
+    © 2025 Institución Educativa Santander — Rectoría
+  </footer>
+
+</body>
+</html>
